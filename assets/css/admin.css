@@ -1,0 +1,74 @@
+/**
+ * Poti Mosaic Gallery - Estilos Admin
+ */
+
+.poti-gallery-usage {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.poti-gallery-usage h2 {
+    margin-top: 0;
+    color: #1d2327;
+    font-size: 1.3rem;
+}
+
+.poti-gallery-usage code {
+    display: inline-block;
+    background: #f6f7f7;
+    padding: 0.5rem 1rem;
+    border-radius: 3px;
+    border: 1px solid #dcdcde;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.875rem;
+    margin: 0.5rem 0;
+}
+
+.poti-gallery-usage ul {
+    margin-left: 1.5rem;
+}
+
+.poti-gallery-usage ul li {
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+.poti-gallery-usage strong {
+    color: #1d2327;
+    font-weight: 600;
+}
+
+/* Formulário de configurações */
+.form-table th {
+    font-weight: 600;
+}
+
+.form-table input[type="number"],
+.form-table select {
+    padding: 0.5rem;
+    font-size: 14px;
+}
+
+.form-table .description {
+    color: #646970;
+    font-style: italic;
+}
+
+/* Botão de submit */
+.wrap .button-primary {
+    background: #2271b1;
+    border-color: #2271b1;
+    box-shadow: 0 1px 0 #2271b1;
+    color: #fff;
+    text-decoration: none;
+    text-shadow: none;
+}
+
+.wrap .button-primary:hover {
+    background: #135e96;
+    border-color: #135e96;
+}
